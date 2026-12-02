@@ -1,12 +1,12 @@
 {
-  "id": "66dc51ee-ea9c-463e-b146-77bdc8895ab3",
-  "createdAt": "2026-12-02T13:58:47.555Z",
+  "id": "27a466d2-bae8-45d8-a91d-ec449c3c0978",
+  "createdAt": "2026-12-02T17:09:47.312Z",
   "runtimeVersion": "1.1",
   "launchAsset": {
-    "hash": "mUA2eEcNgQS6f-nnQb7V5gGSsLua-2kfyuKw17ekx_Y",
-    "key": "99403678470d8104ba7fe9e741bed5e60192b0bb9afb691fcae2b0d7b7a4c7f6",
+    "hash": "enzLMXMnBSOQS_LzFxc3ASTpmSYHAz74hRYnOEmZY3w",
+    "key": "7a7ccb3173270523904bf2f31717370124e9992607033ef8851627384999637c",
     "contentType": "application/javascript",
-    "url": "https://ota.xmfu.cn/ota/bundles/99403678470d8104ba7fe9e741bed5e60192b0bb9afb691fcae2b0d7b7a4c7f6.hbc"
+    "url": "https://ota.xmfu.cn/ota/bundles/7a7ccb3173270523904bf2f31717370124e9992607033ef8851627384999637c.hbc"
   },
   "assets": [
     {
@@ -197,7 +197,7 @@
     "expoClient": {
       "name": "xmfu",
       "slug": "xmfu",
-      "version": "1.1.21",
+      "version": "1.1.22",
       "orientation": "portrait",
       "scheme": "xmfu",
       "userInterfaceStyle": "automatic",
@@ -299,7 +299,7 @@
       },
       "extra": {
         "otaOrigin": "https://ota.xmfu.cn",
-        "appVersion": "1.1.21",
+        "appVersion": "1.1.22",
         "runtimeVersion": "1.1",
         "versionCode": 6,
         "appVariant": "production",
